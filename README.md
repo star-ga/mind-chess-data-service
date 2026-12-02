@@ -1,5 +1,7 @@
 # Mind Chess Data Service
 
+Developed by STARGA, Inc. (https://star.ga)
+
 LAN chess data service in pure Mind. Opening book + TB8 + NNUE via HTTP.
 
 ## Quick Start
